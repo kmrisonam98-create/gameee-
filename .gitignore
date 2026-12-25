@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.tools/
+.env*
+!.env.example
+*.log
+*.tsbuildinfo
+next-env.d.ts
+test-results/
+*.pem
+*firebase-adminsdk*.json
+.firebase/
+*.local.json
+.vercel/
+cache/
+KhelPop-release*.zip
+KhelPop-Promo-Pack*.zip

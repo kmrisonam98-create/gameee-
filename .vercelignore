@@ -1,0 +1,15 @@
+.tools
+.next
+.firebase
+cache
+test-results
+Promo
+node_modules
+.env*
+*.log
+*.tsbuildinfo
+*.pem
+*firebase-adminsdk*.json
+*.local.json
+*.zip
+next-env.d.ts
